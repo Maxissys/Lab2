@@ -1,0 +1,20 @@
+.article {
+  padding: 100px 10%;
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.article.reverse {
+  flex-direction: row-reverse;
+}
+
+.article h2 {
+  font-size: 52px;
+}
+
+.article p {
+  font-size: 18px;
+  max-width: 450px;
+  opacity: .8;
+}

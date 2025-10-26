@@ -1,0 +1,13 @@
+.quote {
+  padding: 120px 20px;
+  text-align: center;
+  background: #111;
+  color: #fff;
+}
+
+.quote h2 {
+  font-size: 42px;
+  font-weight: 600;
+  max-width: 800px;
+  margin: 0 auto;
+}
